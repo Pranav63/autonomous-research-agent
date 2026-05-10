@@ -1,0 +1,80 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  background: #080810;
+  color: #e8e8f0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0f0f1a; }
+::-webkit-scrollbar-thumb { background: #1e1e2e; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #534ab7; }
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.typing-cursor::after {
+  content: '|';
+  animation: blink 1s step-end infinite;
+  color: #7c6fcd;
+}
+
+.node-line {
+  animation: slideUp 0.3s ease forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.pulse-dot {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.report-prose h1, .report-prose h2, .report-prose h3 {
+  color: #e8e8f0;
+  margin: 1.2rem 0 0.6rem;
+  font-weight: 500;
+}
+.report-prose p {
+  color: #9494b0;
+  line-height: 1.8;
+  margin-bottom: 0.8rem;
+  font-size: 14px;
+}
+.report-prose ul, .report-prose ol {
+  color: #9494b0;
+  padding-left: 1.4rem;
+  margin-bottom: 0.8rem;
+}
+.report-prose li { margin-bottom: 0.3rem; font-size: 14px; }
+.report-prose strong { color: #e8e8f0; font-weight: 500; }
+.report-prose code {
+  background: #13131f;
+  border: 1px solid #1e1e2e;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85em;
+  color: #a89fe8;
+}
