@@ -3,7 +3,7 @@
 
 > A production-grade autonomous research agent built with LangGraph, Groq, Qdrant, and Supabase. Give ARIA a research goal — it decomposes it, searches the web and a RAG knowledge base, critiques its own findings, loops until confident, and delivers a structured report with full audit trail streamed live to the UI.
 
-**Live demo:** https://your-app.fly.dev
+**Live demo:** https://autonomous-research-agent.fly.dev/
 
 ---
 
@@ -197,6 +197,14 @@ npm run dev
 ```
 
 Open http://localhost:5173
+
+## Results
+
+![1778405303785](image/README/1778405303785.png)
+
+![1778405275491](image/README/1778405275491.png)
+
+![1778405287709](image/README/1778405287709.png)
 
 ### 4. Test agent directly
 
